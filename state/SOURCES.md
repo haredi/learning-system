@@ -15,9 +15,9 @@ the lesson teaches the mechanism, the PDF supplies the question.
 | 1 | OOP — the four concepts | 05 | ☐ |
 | 2 | Inheritance, association, composition, aggregation | 04 | ☐ |
 | 3 | Overriding vs overloading (runtime vs compile time) | 05 | ☐ |
-| 4 | Is Java pass-by-value? | 01 | ☐ |
-| 5 | Is Java purely object-oriented? | 01 | ☐ |
-| 6 | Wrapper classes, autoboxing and unboxing | 01 | ☐ |
+| 4 | Is Java pass-by-value? | 01 | ☑ 01, 2026-12-14 |
+| 5 | Is Java purely object-oriented? | 01 | ☑ 01, 2026-12-14 |
+| 6 | Wrapper classes, autoboxing and unboxing | 01 | ☑ 01, 2026-12-14 |
 | 7 | Abstract class vs interface | 04 | ☐ |
 | 8 | Collections — Set and List | 08 | ☐ |
 | 9 | Map implementations | 08 | ☐ |
