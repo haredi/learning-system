@@ -10,6 +10,8 @@ Maintained by the `/learn` skill. Read at the start of every session, updated af
 
 One line per track; a lesson changes only its own track's line.
 
+**Focus** — java: 01, 02, 03, 04, 05, 06, 07, 08, 09, 10, 11, 12, 13, 14, 16, 44, 17, 45, 23, 24, 25, 26, 27, 30, 18, 19, 20, 21, 22, 48, 31, 32, 46, 15, 33. Set 2026-12-14: Java, then SQL, then Spring, then Hibernate, then web and testing; one lesson Sun–Thu, review Fri, quiz Sat. After it, row order.
+
 **java** — Topic: 01 — Types, values and references. Step: 3 (exercise written to IDE scratches learn/01-types-values-references/Main.java, 3 bugs, awaiting attempt; base level).
 
 **react** — Topic: R01 — JSX. Step: not started.
